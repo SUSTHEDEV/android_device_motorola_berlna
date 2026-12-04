@@ -18,6 +18,13 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "init.fonts.rc",
+    src: "init.fonts.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "init.mmi.overlay.rc",
     src: "init.mmi.overlay.rc",
     sub_dir: "init/hw",

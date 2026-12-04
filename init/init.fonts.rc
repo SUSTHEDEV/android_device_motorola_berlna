@@ -1,0 +1,12 @@
+on post-fs-data
+    # FontManager custom fonts need /data/fonts/files; system/core's init.rc
+    # mkdir is encryption=Require and races on this device, so create it
+    # unconditionally without the flag.
+    mkdir /data/fonts 0771 root root
+    chmod 0771 /data/fonts
+    chown root root /data/fonts
+    mkdir /data/fonts/files 0771 system system
+    chmod 0771 /data/fonts/files
+    chown system system /data/fonts/files
+    restorecon /data/fonts
+    restorecon /data/fonts/files

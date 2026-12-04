@@ -52,6 +52,7 @@ $(foreach f,$(wildcard $(LOCAL_PATH)/configs/keylayout/*.kl),\
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.1-service-ets2.rc \
     init.ets.rc \
+    init.fonts.rc \
     init.mmi.overlay.rc \
     init.recovery.berlna.rc \
     init.vendor.st21nfc.rc \
