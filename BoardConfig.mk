@@ -44,6 +44,8 @@ VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 # Verified Boot
 BOARD_AVB_ROLLBACK_INDEX := 37
 BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 37
+BOARD_AVB_ALGORITHM := SHA256_RSA4096
+BOARD_AVB_KEY_PATH := /media/android/AOSP/EvolutionX/keys/avb.pem
 
 # inherit from the proprietary version
 include vendor/motorola/berlna/BoardConfigVendor.mk
